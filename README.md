@@ -1,3 +1,7 @@
+INSTRUCTOR 
+
+JUSTINE THAHVE NAVALTA
+
 # PVU Enrollment System
 
 A desktop enrollment management system built with C# (Windows Forms) and T-SQL (Microsoft SQL Server) to streamline student registration and record management.
@@ -42,3 +46,8 @@ A desktop enrollment management system built with C# (Windows Forms) and T-SQL (
 4. As you go to the Cashier Area click the Confirm for the Official Receipt. In that view you can also see the admin info click VIEW STI FORM
 5. After Cashier and Receipt you are going to finalize the enrollment by Clicking Finalize 
 6. Lastly when you already finalized the system you can  see the Master Student Directory you can see each student infos and receipts
+
+
+CREATED BY 
+D.A.G
+ROSE AGUSTIN
