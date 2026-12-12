@@ -39,6 +39,6 @@ A desktop enrollment management system built with C# (Windows Forms) and T-SQL (
 1. Launch the application and open the Admin View
 2. Fill out the required student details (Name, Student ID, Course, Year Level, and Contact Information). Note all field with asterisk must be filled
 3. Click the Go to Cashier
-4. As you go to the Cashier Area click the Confirm for the Official Receip. In that view you can also see the admin info click VIEW STI FORM
+4. As you go to the Cashier Area click the Confirm for the Official Receipt. In that view you can also see the admin info click VIEW STI FORM
 5. After Cashier and Receipt you are going to finalize the enrollment by Clicking Finalize 
 6. Lastly when you already finalized the system you can  see the Master Student Directory you can see each student infos and receipts
